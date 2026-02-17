@@ -1,0 +1,59 @@
+{
+  "workbook_name": "Logistics_Template_KSA_60M.xlsx",
+  "months": 60,
+  "month_header": {
+    "start_row": 6,
+    "start_col": 2,
+    "freeze": "B7"
+  },
+  "sheets_order": [
+    "01_README",
+    "02_INPUTS_REGISTRY",
+    "03_INPUTS_MASTER",
+    "04_SCENARIO_DASHBOARD",
+    "05_CALENDAR_ENGINE",
+    "06_REVENUE_ENGINE_LASTMILE",
+    "07_COGS_ENGINE_LASTMILE",
+    "08_HR_PAYROLL_ENGINE",
+    "09_OPEX_ENGINE",
+    "10_CAPEX_DEBT_ENGINE",
+    "11_WORKING_CAPITAL_ENGINE",
+    "12_TAX_ENGINE",
+    "13_FIN_STATEMENTS",
+    "14_KPI_DASHBOARD",
+    "15_SENSITIVITY",
+    "16_VALUATION",
+    "17_CHECKS_AUDIT",
+    "18_BUSINESSLINE_FREIGHT",
+    "19_BUSINESSLINE_WAREHOUSING",
+    "20_BUSINESSLINE_FULFILLMENT",
+    "21_BUSINESSLINE_CROSSBORDER",
+    "22_BUSINESSLINE_REVERSELOG",
+    "23_BUSINESSLINE_OTHERS"
+  ],
+  "engine_sheets": [
+    "05_CALENDAR_ENGINE",
+    "06_REVENUE_ENGINE_LASTMILE",
+    "07_COGS_ENGINE_LASTMILE",
+    "08_HR_PAYROLL_ENGINE",
+    "09_OPEX_ENGINE",
+    "11_WORKING_CAPITAL_ENGINE",
+    "12_TAX_ENGINE",
+    "18_BUSINESSLINE_FREIGHT",
+    "19_BUSINESSLINE_WAREHOUSING",
+    "20_BUSINESSLINE_FULFILLMENT",
+    "21_BUSINESSLINE_CROSSBORDER",
+    "22_BUSINESSLINE_REVERSELOG",
+    "23_BUSINESSLINE_OTHERS"
+  ],
+  "formula_templates": {
+    "revenue": "={shipments}*{avg_ticket}*{seasonality}",
+    "cogs": "={revenue_ref}*{cogs_pct}",
+    "payroll": "={fte}*{salary}",
+    "opex_alloc": "={base}*{allocation}",
+    "ar": "={rev}*{dso}/30",
+    "ap": "={cogs}*{dpo}/30",
+    "vat_output": "={taxable_rev}*{vat_rate}",
+    "cit": "MAX(0,{ebt}*{cit_rate})"
+  }
+}
